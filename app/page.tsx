@@ -203,10 +203,10 @@ export default function HomePage() {
         {/* Feature Cards */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6">
           {[
-            { icon: '🐛', label: '버그', desc: '잠재적 오류 탐지' },
-            { icon: '⚡', label: '성능', desc: '최적화 제안' },
-            { icon: '📖', label: '가독성', desc: '코드 품질 개선' },
-            { icon: '🔒', label: '보안', desc: '취약점 분석' },
+            { icon: '', label: '버그', desc: '잠재적 오류 탐지' },
+            { icon: '', label: '성능', desc: '최적화 제안' },
+            { icon: '', label: '가독성', desc: '코드 품질 개선' },
+            { icon: '', label: '보안', desc: '취약점 분석' },
           ].map((item) => (
             <div
               key={item.label}

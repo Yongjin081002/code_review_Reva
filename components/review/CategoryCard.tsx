@@ -7,10 +7,10 @@ const CATEGORY_META: Record<
   ReviewCategory,
   { icon: string; label: string; color: string }
 > = {
-  bug: { icon: '🐛', label: '버그', color: '#EF4444' },
-  performance: { icon: '⚡', label: '성능', color: '#F59E0B' },
-  readability: { icon: '📖', label: '가독성', color: '#3B82F6' },
-  security: { icon: '🔒', label: '보안', color: '#8B5CF6' },
+  bug: { icon: '', label: '버그', color: '#EF4444' },
+  performance: { icon: '', label: '성능', color: '#F59E0B' },
+  readability: { icon: '', label: '가독성', color: '#3B82F6' },
+  security: { icon: '', label: '보안', color: '#8B5CF6' },
 }
 
 const SEVERITY_COLORS = {
