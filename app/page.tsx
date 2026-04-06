@@ -106,7 +106,7 @@ export default function HomePage() {
         </p>
       </div>
 
-      {/* Main Input Area */}
+      {/* Main Input */}
       <div className="max-w-4xl mx-auto w-full px-4 pb-16 flex-1">
         <div className="bg-[#111111] border border-[#1E1E1E] rounded-2xl overflow-hidden">
           {/* Toolbar */}
